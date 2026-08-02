@@ -115,12 +115,4 @@ Access the interactive API documentation at `http://localhost:8000/docs`.
 
 ---
 
-## 🤝 Contributing
 
-Contributions, issues, and feature requests are welcome! Feel free to check the [issues page](https://github.com/sreeshanthkprakash-stack/Real-time-facial-emotion-detection/issues).
-
----
-
-## 📜 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
